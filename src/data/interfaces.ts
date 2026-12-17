@@ -74,7 +74,8 @@ export type ProgramOption =
   | "prog-ac-camillero" 
   | "prog-ac-economato" 
   | "prog-ac-economato-2026"
-  | "prog-ac-chofer-sanitario";
+  | "prog-ac-chofer-sanitario"
+  | "prog-ac-porteria";
 
 interface CertificateBaseData {
   studentName: string;
